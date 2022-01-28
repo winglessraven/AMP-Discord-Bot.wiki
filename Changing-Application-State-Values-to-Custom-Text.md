@@ -1,5 +1,3 @@
-# Changing status values to custom text
-
 To use custom text for the application status use the `Change Displayed Status` setting.
 
 ![Settings Page](https://images2.imgbox.com/46/b1/EhaPy9Cl_o.png)
