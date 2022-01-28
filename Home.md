@@ -1,1 +1,1 @@
-Welcome to the AMP-Discord-Bot wiki!
+Nothing to see here.  Check the links on the right hand side ------>
