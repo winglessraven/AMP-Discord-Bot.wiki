@@ -1,4 +1,4 @@
-# Initial Configuration for Embedding Web Panel in AMP
+>Note: This has not been fully tested on Windows or with Controller -> Target setup
 
 ## 1. Enable the Web Panel Setting:
 - Navigate to `Settings > Discord Bot Settings` in your AMP instance.
