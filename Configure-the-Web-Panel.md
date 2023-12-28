@@ -8,8 +8,8 @@
 
 ## 2. Configure the Folders for Accessibility:
 - Create a new folder within your AMP instance to host the panel(s). This should be located inside the `WebRoot` directory.
-  - **For Linux**: As your AMP user run the command `mkdir -p /home/amp/.ampdata/instances/[ADS Name]/WebRoot/WebPanel/`. Replace `[ADS Name]` with your ADS name.
-  - **For Windows**: As your AMP user run the following in cmd/powershell/terminal `mkdir C:\AMPDatastore\Instances\[ADS Name]\WebRoot\WebPanel`. Ensure the correct drive and instance name are used.
+  - **For Linux**: As your AMP user run the command `mkdir -p /home/amp/.ampdata/instances/[ADS Name]/WebRoot/WebPanels/`. Replace `[ADS Name]` with your ADS name.
+  - **For Windows**: As your AMP user run the following in cmd/powershell/terminal `mkdir C:\AMPDatastore\Instances\[ADS Name]\WebRoot\WebPanels`. Ensure the correct drive and instance name are used.
 
 ## 3. Setting Up a Symlink to the HTML File:
 - Create a symbolic link (Symlink) from the WebPanel directory to the WebRoot.
