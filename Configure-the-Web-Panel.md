@@ -14,7 +14,7 @@
 ## 3. Setting Up a Symlink to the HTML File:
 - Create a symbolic link (Symlink) from the WebPanel directory to the WebRoot.
   - **For Linux**: As your AMP user Execute `ln -s /home/amp/.ampdata/instances/[Instance Name]/WebPanel-[InstanceName]/ /home/amp/.ampdata/instances/[ADS Name]/WebRoot/WebPanels/`. Substitute `[Instance Name]` and `[ADS Name]` appropriately.
-  - **For Windows**: As your AMP user run the following in cmd/powershell/terminal `mklink /D C:\AMPDatastore\Instances\[ADS Name]\WebRoot\WebPanel\ C:\AMPDatastore\Instances\[Instance Name]\WebPanel-[InstanceName]\`. Ensure the correct drive and instance names are used.
+  - **For Windows**: As your AMP user run the following in cmd/powershell/terminal `mklink /D C:\AMPDatastore\Instances\[ADS Name]\WebRoot\WebPanels\ C:\AMPDatastore\Instances\[Instance Name]\WebPanel-[InstanceName]\`. Ensure the correct drive and instance names are used.
 
 ## 4. Accessing and Embedding the Web Panel:
 - Open your web browser and navigate to the panel by appending `/WebPanels/WebPanel-[InstanceName]/panel.html` to your AMP instance URL.
