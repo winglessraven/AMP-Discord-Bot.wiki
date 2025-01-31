@@ -1,4 +1,4 @@
-### Errors in Log During Instance Start
+### Errors in log during instance start
 The following errors show in the instance logs during startup. These are known and unavoidable. It does not stop the bot from running.
 
 ```
@@ -13,3 +13,7 @@ The following errors show in the instance logs during startup. These are known a
    at GSMyAdmin.SignatureVerification.GetCertFromFile(String Filename)
    at GSMyAdmin.SignatureVerification.Verify_Certificate(String Filename)
 ```
+
+### Bot not responding to commands but shows online
+
+Occasionally after first time setup, the bot shows as online but does not respond to commands (also nothing logged in the instance logs). If this happens, restart the instance via CLI with `ampinstmgr restart [instance name]`
