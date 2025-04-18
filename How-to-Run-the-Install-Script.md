@@ -28,14 +28,14 @@
      ```
 
 2. **Download the script**:
-   - Download the `install_script.py` file using `wget`.
+   - Download the `install_script.py` file using `wget`:
      ```sh
      wget https://raw.githubusercontent.com/winglessraven/AMP-Discord-Bot/master/install_script.py
      ```
 
 3. **Run the Script**:
    - Navigate to the directory containing the script.
-   - To install with all options:
+   - To install with interactive prompts:
      ```sh
      python3 install_script.py
      ```
@@ -43,5 +43,22 @@
      ```sh
      python3 install_script.py --update-only
      ```
+   - To run the script non-interactively using command-line switches:
+     ```sh
+     python3 install_script.py --base-path "/your/amp/instances/path" --ads-name "ADS01" --license-key "YOUR-LICENSE-KEY"
+     ```
+   - You can combine `--update-only` with other switches to skip prompts entirely:
+     ```sh
+     python3 install_script.py --update-only --base-path "/your/amp/instances/path" --ads-name "ADS01"
+     ```
 
-Follow the prompts during execution to provide the necessary information such as the base path and ADS instance name.
+### Available Command-Line Switches
+
+| Switch           | Description                                                  |
+|------------------|--------------------------------------------------------------|
+| `--base-path`    | Optional. Sets the base path to AMP instances                |
+| `--ads-name`     | Optional. Sets the name of the ADS instance                  |
+| `--license-key`  | Optional. Developer license key used for instance activation |
+| `--update-only`  | Optional. Only update existing instances, skip activation    |
+
+> If a switch is not provided, the script will prompt for input during execution.
